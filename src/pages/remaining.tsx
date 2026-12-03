@@ -439,7 +439,7 @@ export const AboutPage = () => {
                         <img src="/static/images/physio/4.jpg" alt="Learning" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold mb-3 text-gray-900">1. Learning & Teaching</h3>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">1.Academic -  Learning & Teaching</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Practice Design Thinking-Based Academic Learning & Teaching. We move from rote memorization to active understanding.</p>
                     </div>
                 </div>
@@ -450,7 +450,7 @@ export const AboutPage = () => {
                         <img src="/static/images/physio/5.jpg" alt="Skill Development" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold mb-3 text-gray-900">2. Skill & Career Development</h3>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">2.Training - Skill & Career Development</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Build life skills through various clubs and contests. Preparing students for careers that don't even exist yet.</p>
                     </div>
                 </div>
@@ -461,7 +461,7 @@ export const AboutPage = () => {
                         <img src="/static/images/physio/2.jpg" alt="Creativity" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold mb-3 text-gray-900">3. Centre for Creativity</h3>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">3. Research & Development - Centre for Creativity</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Hands-on experience solving key industrial problems with latest technologies in our Innovation Hub.</p>
                     </div>
                 </div>
@@ -472,7 +472,7 @@ export const AboutPage = () => {
                         <img src="/static/images/physio/8.jpg" alt="Industry Partnership" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold mb-3 text-gray-900">4. Industry Partnership</h3>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">4. Placement - Industry Partnership</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Connecting classrooms with boardrooms. Students learn business sense directly from industry leaders.</p>
                     </div>
                 </div>
@@ -483,7 +483,7 @@ export const AboutPage = () => {
                         <img src="/static/images/physio/1.jpg" alt="Social Responsibility" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-bold mb-3 text-gray-900">5. Social Responsibility</h3>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">5. Character Building - Social Responsibility</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Cultivating compassion. Giving back to society through impactful social service initiatives.</p>
                     </div>
                 </div>
